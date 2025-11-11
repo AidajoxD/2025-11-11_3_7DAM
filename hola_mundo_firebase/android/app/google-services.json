@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022084632651",
+    "project_id": "holamundox2-41a1a",
+    "storage_bucket": "holamundox2-41a1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022084632651:android:00e0f0b7357016a4bd3dce",
+        "android_client_info": {
+          "package_name": "com.example.hola_mundo_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi_k3SAMt1oh8NFY0ORteTrvLRmZSh9-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
